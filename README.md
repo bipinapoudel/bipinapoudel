@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Bipina Poudel  
 
-👩‍💻 **Data Engineer | 📊 IT Project Manager | 🔐 Cybersecurity Enthusiast**  
+👩‍💻 **Senior Data Engineer | 📊 IT Project Manager | 🔐 Cybersecurity Enthusiast**  
 
 Designing scalable data pipelines and driving projects from idea to delivery.  
 Passionate about transforming data into actionable insights and building secure, resilient systems.  
